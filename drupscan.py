@@ -16,7 +16,7 @@ from updatevulnerabilitylist import updatevuln
 from drupcheck import checkifdrupal
 from drupupdate import drupupdate
 
-version = "1.0.0 [Beta]"
+version = "2.0.0"
 drupalversion = ""
 
 
